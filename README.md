@@ -1,6 +1,6 @@
 # Nord Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/nord.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/nord)
+[![Lint](https://github.com/home-assistant-community-themes/nord/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/nord/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
 
 > The Nord Theme by Jasperro
